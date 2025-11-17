@@ -1,28 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh">
 <head>
-  <meta charset="UTF-8">
-  <title>Joe's Personal Website</title>
-  <style>
-    body {
-      font-family: -apple-system, Helvetica, Arial;
-      margin: 40px;
-      background: #f5f5f5;
-    }
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 15px;
-      max-width: 600px;
-      margin: auto;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WangYou</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
 </head>
 <body>
-  <div class="card">
-    <h1>Hello, I'm Joe 👋</h1>
-    <p>Welcome to my personal website!</p>
-  </div>
+    <div class="container">
+        <img src="avatar.jpg" class="avatar" alt="avatar">
+
+        <h1>WangYou</h1>
+        <p>研究生｜正在学习开发</p>
+
+        <div class="links">
+            <a href="https://www.instagram.com/joeapost" target="_blank">Instagram</a>
+        </div>
+
+        <a class="button" href="#about">了解我</a>
+    </div>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("/sw.js");
+        }
+    </script>
 </body>
 </html>
